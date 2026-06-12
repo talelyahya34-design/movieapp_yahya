@@ -1,0 +1,12 @@
+# File con la API key — NON committare mai!
+js/config.js
+config.local.js
+.env
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CineStream — Film</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="index.html" class="logo">Cine<span>Stream</span></a>
+    <nav aria-label="Navigazione principale">
+      <ul class="site-nav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="movies.html" class="active">Film</a></li>
+        <li><a href="series.html">Serie TV</a></li>
+        <li><a href="profile.html">Profilo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+
+    <div class="page-hero">
+      <h1>Film Popolari</h1>
+      <p>I film più visti in questo momento</p>
+    </div>
+
+    <section class="section" aria-labelledby="movies-title">
+      <h2 class="section__title" id="movies-title">In Evidenza</h2>
+      <div class="cards-grid" id="movies-grid" role="list">
+        <!-- Le card vengono inserite da movies.js -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2024 CineStream · Dati forniti da <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a></p>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/movies.js"></script>
+
+</body>
+</html>
